@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3ff">
+  <meta name="description" content="CodeInPurple — beginner-friendly coding tutorials, guided projects and a welcoming developer community.">
+  <title>CodeInPurple | Learn, Build & Grow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="web.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="CodeInPurple home">
+        <img src="logo.webp" alt="CodeInPurple logo">
+        <span>CodeIn<span class="brand-accent">Purple</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#resources">Resources</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="#join">Join community <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR SPACE TO LEARN & CREATE</span>
+          <h1>Build your skills.<br><span class="gradient-text">Create your future.</span></h1>
+          <p class="hero-lead">A cozy corner of the internet where learning meets creativity. Explore beginner-friendly tutorials, practical coding tips and guided projects — one step at a time.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tutorials">Explore tutorials <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn btn-outline" href="#about"><i class="fa-regular fa-circle-play"></i> Discover our story</a>
+          </div>
+          <div class="hero-note"><span class="note-icon"><i class="fa-solid fa-heart"></i></span><span>Made for curious minds — beginners are always welcome.</span></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="visual-glow"></div>
+          <img src="lap.webp" alt="Illustration of a learner coding on a laptop" class="hero-image">
+          <div class="floating-card floating-code"><i class="fa-solid fa-code"></i><span><b>Learn by doing</b><small>Small steps, real progress</small></span></div>
+          <div class="floating-card floating-heart"><i class="fa-solid fa-heart"></i><span><b>Grow together</b><small>A friendly community</small></span></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="intro-strip">
+      <div class="wrap strip-inner">
+        <span><i class="fa-solid fa-wand-magic-sparkles"></i> Beginner friendly</span>
+        <span><i class="fa-solid fa-laptop-code"></i> Learn through projects</span>
+        <span><i class="fa-solid fa-people-group"></i> Community powered</span>
+        <span><i class="fa-solid fa-book-open"></i> Useful resources</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="wrap two-col">
+        <div class="about-visual reveal">
+          <div class="image-backdrop"></div>
+          <img src="about-img-transparent.webp" alt="Illustration of a developer learning at a laptop">
+          <div class="mini-label"><i class="fa-solid fa-seedling"></i><span>Learn at your own pace</span></div>
+        </div>
+        <div class="section-copy reveal">
+          <span class="eyebrow">A LITTLE ABOUT US</span>
+          <h2>Welcome to <span class="gradient-text">CodeInPurple</span></h2>
+          <p>We believe coding should feel less intimidating and more exciting. CodeInPurple brings learning materials, project inspiration and a supportive developer community together in one place.</p>
+          <p>Whether you are writing your first line of code or refreshing what you already know, find a clear path to practise, experiment and keep improving.</p>
+          <a href="#features" class="text-link">See what you can explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="features">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="eyebrow">WHY CODEINPURPLE</span>
+          <h2>Everything you need to <span class="gradient-text">keep growing</span></h2>
+          <p>Simple, practical and thoughtfully organised for your learning journey.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><div class="feature-icon lilac"><i class="fa-solid fa-graduation-cap"></i></div><h3>Beginner-friendly learning</h3><p>Understand core concepts with clear explanations and approachable tutorials.</p></article>
+          <article class="feature-card reveal"><div class="feature-icon pink"><i class="fa-solid fa-people-group"></i></div><h3>Developer community</h3><p>Connect with learners, exchange ideas and celebrate each other's progress.</p></article>
+          <article class="feature-card reveal"><div class="feature-icon blue"><i class="fa-solid fa-rocket"></i></div><h3>Hands-on projects</h3><p>Turn concepts into practice with small projects you can build and showcase.</p></article>
+          <article class="feature-card reveal"><div class="feature-icon yellow"><i class="fa-solid fa-book-open"></i></div><h3>Curated resources</h3><p>Find useful references, tools and learning links in one organised hub.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap showcase-grid">
+        <div class="showcase-image reveal"><img src="project.webp" alt="Illustration representing coding project showcases"></div>
+        <div class="section-copy reveal">
+          <span class="eyebrow">MAKE SOMETHING REAL</span>
+          <h2>Learn it. Build it. <span class="gradient-text">Show it.</span></h2>
+          <p>Projects help turn a new concept into a skill you can demonstrate. Start with a small idea, improve it with practice and share what you create.</p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-circle-check"></i> Project ideas for different skill levels</li>
+            <li><i class="fa-solid fa-circle-check"></i> A place to showcase your work</li>
+            <li><i class="fa-solid fa-circle-check"></i> Inspiration to keep experimenting</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Share your project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="tutorials">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="eyebrow">START SOMEWHERE</span>
+          <h2>Explore and <span class="gradient-text">learn your way</span></h2>
+          <p>Choose a starting point and take the next step at your own pace.</p>
+        </div>
+        <div class="learning-grid">
+          <article class="learning-card reveal"><img src="tutorial.webp" alt="Beginner-friendly coding tutorial illustration"><div class="learning-content"><span class="card-kicker">LEARN</span><h3>Beginner Tutorials</h3><p>Build a strong foundation with simple, step-by-step topics.</p><a href="#contact" class="text-link">Explore learning <i class="fa-solid fa-arrow-right"></i></a></div></article>
+          <article class="learning-card reveal"><img src="resource.webp" alt="Resource hub illustration"><div class="learning-content"><span class="card-kicker">DISCOVER</span><h3>Resource Hub</h3><p>Keep helpful references and learning tools close at hand.</p><a href="#contact" class="text-link">Find resources <i class="fa-solid fa-arrow-right"></i></a></div></article>
+          <article class="learning-card reveal"><img src="community.webp" alt="Developer community illustration"><div class="learning-content"><span class="card-kicker">CONNECT</span><h3>Developer Community</h3><p>Meet other curious minds and learn through sharing.</p><a href="#join" class="text-link">Meet the community <i class="fa-solid fa-arrow-right"></i></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-section section" id="join">
+      <div class="wrap join-panel reveal">
+        <div class="join-copy">
+          <span class="eyebrow light-eyebrow">YOUR NEXT STEP STARTS HERE</span>
+          <h2>Let's make learning<br>feel <span>more exciting.</span></h2>
+          <p>Join a welcoming space to learn, build and grow together. Bring your curiosity — we'll bring the purple.</p>
+          <div class="join-points"><span><i class="fa-solid fa-check"></i> All skill levels welcome</span><span><i class="fa-solid fa-check"></i> Learn at your own pace</span></div>
+        </div>
+        <div class="join-art"><img src="community.webp" alt="People connecting in a developer community"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="section-copy reveal">
+          <span class="eyebrow">SAY HELLO</span>
+          <h2>Have a question or <span class="gradient-text">an idea?</span></h2>
+          <p>We would love to hear from you. Send a message about learning, projects or ways to collaborate.</p>
+          <div class="contact-detail"><span class="contact-icon"><i class="fa-regular fa-envelope"></i></span><span><b>Get in touch</b><small>Use the message form and tell us what's on your mind.</small></span></div>
+          <div class="contact-detail"><span class="contact-icon"><i class="fa-solid fa-heart"></i></span><span><b>Keep creating</b><small>Your next idea could be your best project yet.</small></span></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <h3>Send us a message</h3>
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button class="btn btn-primary form-submit" type="submit">Send message <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="form-note" id="formNote" role="status">Demo form — connect it to a backend or form service to receive messages.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand"><a class="brand" href="#home"><span>CodeIn<span class="brand-accent">Purple</span></span></a><p>A cozy space where learning meets creativity.</p></div>
+      <div class="footer-links"><b>Explore</b><a href="#about">About</a><a href="#features">Features</a><a href="#projects">Projects</a><a href="#resources">Resources</a></div>
+      <div class="footer-links"><b>Get started</b><a href="#tutorials">Tutorials</a><a href="#join">Community</a><a href="#contact">Contact</a></div>
+      <a class="back-top" href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year"></span> CodeInPurple. All rights reserved.</span><span>Made with <i class="fa-solid fa-heart"></i> and a little purple.</span></div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+    });
+    document.querySelectorAll('.nav-link, .nav-cta').forEach(link => link.addEventListener('click', () => {
+      navMenu.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }));
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      document.getElementById('formNote').textContent = 'Thanks! This demo form is ready to connect to your email or backend service.';
+      event.target.reset();
+    });
+  </script>
+</body>
+</html>
